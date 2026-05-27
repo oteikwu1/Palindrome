@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --btn-color: #a404df;
+    --body-bg-color: #dedcff;
+    --text-color: #3a3a3a;
+    --primary-color: #ffffff;
+    --result-color: #433BFF;
+    --error-color: #ff0000;
+    --main-font: 'poppins', sans-serif;
+    --button-radius: 6px;
+    --container-radius: 10px;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: var(--body-bg-color);
+}
+
+.main-container {
+    background-color: var(--primary-color);
+    padding: 1.2em;
+    border-radius: var(--container-radius);
+    max-width:  400px;
+    width: 100%;
+    height: fit-content;
+    box-shadow: 4px 4px 8px rgba(114, 113, 113, 0.3);
+}
+
+.title {
+    color: var(--text-color);
+    font-family: var(--main-font);
+    font-size: 2em;
+    text-transform: capitalize;
+    margin: 1rem 0;
+    text-align: center;
+}
+
+.sub-title {
+    color: var(--text-color);
+    font-family: var(--main-font);
+    margin-bottom: 1em;
+    text-align: center;
+}
+
+.input-text {
+    padding: 10px 8px;
+    border: 2px solid var(--text-color);
+    border-radius: var(--button-radius);
+    max-width: 300px;
+    width: 100%;
+    margin: 1em auto;
+    display: block;
+    color: var(--text-color);
+    font-size: 1em;
+    font-family: var(--main-font);
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+}
+
+.btn {
+    background-color: var(--btn-color);
+    color: var(--primary-color);
+    border: none;
+    border-radius: var(--button-radius);
+    cursor: pointer;
+    padding: 12px 24px;
+    width: 85%;
+    margin: .6em 0;
+    font-size: 1em;
+}
+
+.result {
+   font-family: var(--main-font);
+   font-size: 1.4em;
+   margin-left: 1.4em;
+}
